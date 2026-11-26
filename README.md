@@ -1,6 +1,16 @@
 # Plotador de Funções
 
+**C++17 · Qt 6 · CMake**
+
 Aplicação desktop em C++ e Qt para visualizar gráficos de funções. É possível adicionar expressões, definir a cor de cada curva e ajustar a região mostrada no plano cartesiano.
+
+<p align="center">
+  <img src="docs/img/exemplo-de-funcoes.png" alt="Parábola x ao quadrado e seno de x em um mesmo gráfico" width="880">
+</p>
+
+Gráfico ilustrativo das expressões que podem ser inseridas no aplicativo.
+
+## Funcionalidades
 
 - `mainplotador.*` contém a janela principal e os controles do gráfico.
 - `lehfuncao.*` contém o diálogo para inserir uma expressão.
